@@ -1,5 +1,7 @@
 # RestBuddy
 
+> 状态：索引 ｜ 权威：否 ｜ 更新：2026-10-25
+
 多端休息提醒应用 - Windows / macOS / Android / iOS
 
 ## 功能特性
